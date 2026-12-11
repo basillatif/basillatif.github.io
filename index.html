@@ -1,40 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <title>Basil Latif | Chief Data Officer & Data Executive</title>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-162050765-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'UA-162050765-1');
-  </script>
-  <!-- END OF GOOGLE ANALYTICS TAG -->
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>Basil Latif | Chief Data Officer &amp; Data Executive</title>
   <meta name="description" content="Basil Latif. Chief Data Officer, data executive, and technical leader helping organizations build AI, analytics, and data infrastructure.">
   <meta name="author" content="Basil Latif">
-  
-  <!-- External CSS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
+  <link rel="preload" as="image" href="images/hero_headshot.jpg">
 
   <script data-goatcounter="https://basillatif.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+  <script src="home.js" defer></script>
+
+  <link rel="canonical" href="https://basillatif.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Basil Latif | Chief Data Officer &amp; Data Executive">
+  <meta property="og:description" content="Basil Latif. Chief Data Officer, data executive, and technical leader helping organizations build AI, analytics, and data infrastructure.">
+  <meta property="og:url" content="https://basillatif.github.io/">
+  <meta property="og:image" content="https://basillatif.github.io/images/headshot3.jpeg">
+  <meta name="twitter:card" content="summary">
 </head>
-<body>
+<body class="home">
 
-  <!-- Header Section -->
-  <header>
-    <div class="header-inner">
-      <h1>Basil Latif</h1>
-      <p>Chief Data Officer &amp; Data Executive</p>
-    </div>
-  </header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation Bar -->
-  <nav class="topnav">
+  <nav class="topnav home-nav" aria-label="Main">
     <a href="index.html" class="active" aria-current="page">Home</a>
     <a href="projects.html">Work</a>
     <a href="teaching.html">Teaching</a>
@@ -42,98 +39,189 @@
     <a href="contact.html">Contact</a>
   </nav>
 
-  <!-- Main Container -->
-  <div class="container">
+  <main id="main">
 
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <p class="hero-tagline">I lead data strategy from the executive seat and still know how the systems are built. As a Chief Data Officer, I help organizations turn analytics, AI, and data infrastructure into operating leverage.</p>
-        <p class="hero-cta"><a href="contact.html">Get in touch</a></p>
+    <!-- ============ HERO ============ -->
+    <section class="h-hero" aria-labelledby="hero-title">
+      <div class="h-hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="grid"></span>
+        <span class="spotlight"></span>
+      </div>
+
+      <div class="h-hero-inner">
+        <div class="h-hero-copy">
+          <p class="h-status"><span class="pulse" aria-hidden="true"></span> Now: Chief Data Officer at Paragon</p>
+          <h1 id="hero-title" class="h-name">Basil Latif</h1>
+          <p class="h-headline">
+            I turn data &amp; AI into
+            <span class="rotator" aria-live="polite">
+              <span class="rotator-word is-active">operating leverage.</span>
+              <span class="rotator-word">better decisions.</span>
+              <span class="rotator-word">products people use.</span>
+              <span class="rotator-word">measurable growth.</span>
+            </span>
+          </p>
+          <p class="h-sub">Chief Data Officer who still ships the systems. I lead data strategy from the executive seat, build production AI by hand, and teach the next generation of data scientists.</p>
+          <div class="h-ctas">
+            <a class="btn-pop" href="consulting.html">Work with me <span aria-hidden="true">→</span></a>
+            <a class="btn-ghost" href="projects.html">See what I'm building</a>
+          </div>
+          <ul class="h-social" aria-label="Elsewhere">
+            <li><a href="https://www.linkedin.com/in/basil-latif/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://basil-latif.medium.com/" target="_blank" rel="noopener noreferrer">Medium</a></li>
+            <li><a href="https://github.com/basillatif" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+
+        <div class="h-hero-photo">
+          <div class="photo-ring">
+            <img src="images/hero_headshot.jpg" alt="Portrait of Basil Latif" width="600" height="900">
+          </div>
+          <span class="chip chip-a"><strong>CDO</strong> + hands-on builder</span>
+          <span class="chip chip-b"><strong>18</strong> courses taught</span>
+          <span class="chip chip-c"><strong>AI</strong> in production</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#stats" aria-label="Scroll to highlights"><span></span></a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section id="stats" class="h-stats" aria-label="Highlights">
+      <div class="stat reveal">
+        <span class="stat-num" data-count="12">12</span>
+        <span class="stat-label">clients &amp; partners</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-count="9">9</span>
+        <span class="stat-label">universities taught at</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-count="18">18</span>
+        <span class="stat-label">courses taught</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-count="8" data-suffix="+">8+</span>
+        <span class="stat-label">talks since 2024</span>
       </div>
     </section>
 
-    <!-- Executive Summary -->
-    <section class="executive-summary">
-      <h2>Executive Profile</h2>
-      <p>Current Chief Data Officer with a hands-on technical background across data science, data engineering, machine learning, analytics platforms, and full-stack delivery. I have held senior technical roles while advising leaders on data strategy, team design, AI adoption, and measurable business outcomes.</p>
-    </section>
-
-    <!-- Key Experience -->
-    <section class="key-experience">
-      <h2>Key Experience</h2>
-      <div class="experience-grid">
-        <div class="experience-item">
-          <h3>Executive Leadership</h3>
-          <ul>
-            <li>Chief Data Officer responsibilities</li>
-            <li>Data strategy, operating models & roadmaps</li>
-            <li>Executive communication & stakeholder alignment</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <h3>Technical Depth</h3>
-          <ul>
-            <li>Machine learning systems & predictive modeling</li>
-            <li>Data pipelines, warehouses & analytics infrastructure</li>
-            <li>SQL, Python, cloud platforms & BI tools</li>
-          </ul>
-        </div>
-        <div class="experience-item">
-          <h3>Advisory & Education</h3>
-          <ul>
-            <li>Advising teams on AI and analytics adoption</li>
-            <li>Graduate teaching in databases, data science & deep learning</li>
-            <li>Mentorship for technical and business audiences</li>
-          </ul>
+    <!-- ============ LOGO MARQUEE ============ -->
+    <section class="h-marquee" aria-label="Clients and partners">
+      <p class="eyebrow center">Trusted by teams at</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="images/paragon_logo.png" alt="Paragon">
+          <img src="images/lexipol.png" alt="Lexipol">
+          <img src="images/hyperdrive.png" alt="Hyperdrive Bio">
+          <img src="images/IQ_logo.jpg" alt="Interview Query">
+          <img src="images/lvmg.png" alt="La Verne Medical Group">
+          <img src="images/iconycs.jpeg" alt="Iconycs">
+          <img src="images/upwork_logo.jpg" alt="Upwork">
+          <img src="images/lob_logo.jpg" alt="Lob">
+          <img src="images/lojistic_logo.png" alt="Lojistic">
+          <img src="images/ascend-logo.png" alt="Ascend.io">
+          <img src="images/sawesome_logo.png" alt="Sawesome Toys">
+          <img src="images/SunDog-Logo.png" alt="Sundog Software">
         </div>
       </div>
     </section>
 
-    <!-- Technical Expertise -->
-    <section class="technical-expertise">
-      <h2>Technical Expertise</h2>
-      <div class="expertise-columns">
-        <div class="expertise-col">
-          <h4>Executive Competencies</h4>
+    <!-- ============ WHAT I DO ============ -->
+    <section class="h-section" aria-labelledby="do-title">
+      <p class="eyebrow">What I do</p>
+      <h2 id="do-title" class="h-title">Strategy in the boardroom. <span class="grad">Code in production.</span></h2>
+      <div class="pillars">
+        <article class="pillar reveal" data-tilt>
+          <span class="pillar-num">01</span>
+          <h3>Lead</h3>
+          <p>Data strategy, operating models and roadmaps, set from the Chief Data Officer seat and aligned with the people who sign off on them.</p>
           <ul>
-            <li>Data strategy & governance</li>
+            <li>Data strategy &amp; governance</li>
             <li>Analytics organization design</li>
-            <li>AI roadmap development</li>
-            <li>Business intelligence & performance measurement</li>
+            <li>AI roadmaps that survive contact with reality</li>
           </ul>
-        </div>
-        <div class="expertise-col">
-          <h4>Technical Roles Held</h4>
+          <a href="consulting.html" class="pillar-link">Advisory <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="pillar reveal" data-tilt>
+          <span class="pillar-num">02</span>
+          <h3>Build</h3>
+          <p>Machine learning systems, data pipelines and AI agents, built hands-on by someone who has held the Lead Data Scientist and Senior Data Engineer titles.</p>
           <ul>
-            <li>Chief Data Officer</li>
-            <li>Lead Data Scientist</li>
-            <li>Senior Data Engineer</li>
-            <li>Analytics consultant & technical advisor</li>
+            <li>ML systems &amp; predictive modeling</li>
+            <li>Pipelines, warehouses &amp; BI</li>
+            <li>LLM apps, RAG &amp; agents</li>
           </ul>
-        </div>
+          <a href="projects.html" class="pillar-link">Current work <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="pillar reveal" data-tilt>
+          <span class="pillar-num">03</span>
+          <h3>Teach</h3>
+          <p>Graduate courses in databases, data science and deep learning, plus talks for technical and business audiences.</p>
+          <ul>
+            <li>Loyola Marymount University</li>
+            <li>Cal State Long Beach &amp; more</li>
+            <li>Meetups, panels &amp; MBA classes</li>
+          </ul>
+          <a href="teaching.html" class="pillar-link">Teaching <span aria-hidden="true">→</span></a>
+        </article>
       </div>
     </section>
 
-    <!-- Industries -->
-    <section class="industries">
-      <h2>Industries</h2>
-      <ul class="industries-list">
-        <li>Clean Transportation & Sustainability</li>
-        <li>Real Estate & Housing Analytics</li>
-        <li>E-commerce & Marketplace Intelligence</li>
-        <li>Higher Education & EdTech</li>
+    <!-- ============ LATEST ============ -->
+    <section class="h-section h-latest" aria-labelledby="latest-title">
+      <p class="eyebrow">Latest</p>
+      <h2 id="latest-title" class="h-title">On stage &amp; on the page</h2>
+      <div class="latest-grid">
+        <a class="latest-card reveal" href="speaking.html">
+          <span class="tag tag-hot">Talk · Oct 2026</span>
+          <h3>Your AI Agent Works. But Can You Trust It?</h3>
+          <p>OpenClaw LA</p>
+        </a>
+        <a class="latest-card reveal" href="speaking.html">
+          <span class="tag">Talk · Jun 2026</span>
+          <h3>How I Built a World Cup Prediction Engine using GenAI</h3>
+          <p>Product.ai</p>
+        </a>
+        <a class="latest-card reveal" href="https://basil-latif.medium.com/production-ai-is-a-systems-problem-not-a-prompting-problem-88bccf7aec0f" target="_blank" rel="noopener noreferrer">
+          <span class="tag">Article</span>
+          <h3>Production AI Is a Systems Problem, Not a Prompting Problem</h3>
+          <p>Medium</p>
+        </a>
+        <a class="latest-card reveal" href="https://medium.com/data-science-collective/the-model-is-the-least-important-part-of-your-ai-system-7547100bb45e" target="_blank" rel="noopener noreferrer">
+          <span class="tag">Article</span>
+          <h3>The Model Is the Least Important Part of Your AI System</h3>
+          <p>Data Science Collective</p>
+        </a>
+      </div>
+      <p class="latest-more"><a href="speaking.html">All talks <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <!-- ============ INDUSTRIES ============ -->
+    <section class="h-section h-industries" aria-labelledby="ind-title">
+      <p class="eyebrow">Industries</p>
+      <h2 id="ind-title" class="visually-hidden">Industries</h2>
+      <ul class="pill-row">
+        <li class="reveal">Clean Transportation &amp; Sustainability</li>
+        <li class="reveal">Real Estate &amp; Housing Analytics</li>
+        <li class="reveal">E-commerce &amp; Marketplace Intelligence</li>
+        <li class="reveal">Higher Education &amp; EdTech</li>
+        <li class="reveal">Healthcare &amp; Life Sciences</li>
       </ul>
     </section>
 
-    <!-- Image Section -->
-    <section class="image-section">
-      <img src="images/headshot3.jpeg" alt="Basil Latif" width="300" height="450" class="headshot">
+    <!-- ============ CTA ============ -->
+    <section class="h-cta reveal" aria-labelledby="cta-title">
+      <h2 id="cta-title">Need senior data leadership <span class="nowrap">without a full-time hire?</span></h2>
+      <p>Let's talk about where data and AI can move your numbers.</p>
+      <a class="btn-pop btn-pop-light" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
     </section>
 
-  </div>
+  </main>
 
-  <!-- Footer -->
   <footer>
     <p>&copy; 2026 Basil Latif. All rights reserved.</p>
     <p style="margin-top:8px;color:#888;">
