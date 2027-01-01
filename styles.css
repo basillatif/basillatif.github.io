@@ -1,9 +1,9 @@
 /* ================================================
    Basil Latif — Personal Site
-   Design: Modern, clean, dark header with blue-green accents
+   Design: Ink & brass editorial theme
    ================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
 
 /* ---- Reset ---- */
 *, *::before, *::after {
@@ -14,23 +14,26 @@
 
 /* ---- Base ---- */
 :root {
-  --accent: #0f766e;
-  --accent-dark: #115e59;
-  --accent-glow: rgba(15, 118, 110, 0.14);
-  --accent-glow-strong: rgba(15, 118, 110, 0.24);
-  --dark: #0f172a;
-  --dark-2: #1e293b;
-  --text: #1e293b;
-  --text-muted: #64748b;
-  --text-light: #94a3b8;
-  --border: #e2e8f0;
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --bg-subtle: #f8fafc;
-  --radius: 10px;
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
-  --shadow: 0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.05);
-  --shadow-lg: 0 12px 40px rgba(0,0,0,0.12), 0 4px 12px rgba(0,0,0,0.08);
+  --accent: #b45309;
+  --accent-dark: #9a3412;
+  --accent-glow: rgba(180, 83, 9, 0.14);
+  --accent-glow-strong: rgba(180, 83, 9, 0.24);
+  --highlight: #d4a056;
+  --dark: #161311;
+  --dark-2: #241e19;
+  --text: #1c1917;
+  --text-muted: #5c534a;
+  --text-light: #8a7f74;
+  --border: #e4d9c8;
+  --bg: #f3eee6;
+  --card: #fffdf8;
+  --bg-subtle: #efe8dc;
+  --display: 'Fraunces', 'Georgia', serif;
+  --sans: 'Source Sans 3', 'Segoe UI', sans-serif;
+  --radius: 12px;
+  --shadow-sm: 0 1px 3px rgba(22, 19, 17, 0.08), 0 1px 2px rgba(22, 19, 17, 0.05);
+  --shadow: 0 4px 16px rgba(22, 19, 17, 0.09), 0 2px 6px rgba(22, 19, 17, 0.05);
+  --shadow-lg: 0 12px 40px rgba(22, 19, 17, 0.14), 0 4px 12px rgba(22, 19, 17, 0.08);
 }
 
 html {
@@ -38,12 +41,12 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  line-height: 1.7;
+  font-family: var(--sans);
+  line-height: 1.65;
   color: var(--text);
   background-color: var(--bg);
-  font-size: 14px;
-  letter-spacing: -0.01em;
+  font-size: 16px;
+  letter-spacing: 0.005em;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -64,8 +67,8 @@ a:hover {
 
 /* ---- Header ---- */
 header {
-  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-2) 58%, #0f2f3a 100%);
-  padding: 3.5rem 2rem 3rem 2rem;
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-2) 58%, #3a2416 100%);
+  padding: 3.25rem 2rem 2.75rem 2rem;
   text-align: left;
   position: relative;
   overflow: hidden;
@@ -78,7 +81,7 @@ header::before {
   right: -60px;
   width: 300px;
   height: 300px;
-  background: radial-gradient(circle, rgba(20, 184, 166, 0.24) 0%, rgba(14, 116, 144, 0.12) 42%, transparent 72%);
+  background: radial-gradient(circle, rgba(212, 160, 86, 0.28) 0%, rgba(180, 83, 9, 0.12) 42%, transparent 72%);
   pointer-events: none;
 }
 
@@ -89,7 +92,7 @@ header::after {
   left: 30%;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(15, 118, 110, 0.12) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(180, 83, 9, 0.16) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -101,20 +104,21 @@ header::after {
 }
 
 header h1 {
+  font-family: var(--display);
   font-size: 2.75rem;
   font-weight: 700;
-  color: #ffffff;
+  color: #fffdf8;
   margin-bottom: 0.4rem;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.03em;
   line-height: 1.1;
 }
 
 header p {
-  font-size: 14px;
-  color: #94a3b8;
+  font-size: 15px;
+  color: #c4b8aa;
   font-weight: 400;
   margin: 0;
-  letter-spacing: 0;
+  letter-spacing: 0.01em;
 }
 
 /* ---- Navigation ---- */
@@ -122,25 +126,25 @@ header p {
   display: flex;
   gap: 0.25rem;
   padding: 0 2rem;
-  background: rgba(15, 23, 42, 0.96);
+  background: rgba(22, 19, 17, 0.96);
   flex-wrap: wrap;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(212, 160, 86, 0.18);
   position: sticky;
   top: 0;
   z-index: 100;
   backdrop-filter: blur(12px);
   justify-content: center;
-  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 10px 30px rgba(22, 19, 17, 0.14);
 }
 
 .topnav a {
-  font-size: 14px;
-  font-weight: 500;
-  color: #94a3b8;
+  font-size: 15px;
+  font-weight: 600;
+  color: #c4b8aa;
   text-decoration: none;
   padding: 1rem 0.875rem;
   transition: color 0.2s ease;
-  letter-spacing: 0;
+  letter-spacing: 0.02em;
   position: relative;
   white-space: nowrap;
 }
@@ -152,14 +156,14 @@ header p {
   left: 0.875rem;
   right: 0.875rem;
   height: 2px;
-  background: var(--accent);
+  background: var(--highlight);
   transform: scaleX(0);
   transition: transform 0.2s ease;
   border-radius: 2px 2px 0 0;
 }
 
 .topnav a:hover {
-  color: #ffffff;
+  color: #fffdf8;
 }
 
 .topnav a:hover::after {
@@ -167,7 +171,7 @@ header p {
 }
 
 .topnav a.active {
-  color: #ffffff;
+  color: #fffdf8;
 }
 
 .topnav a.active::after {
@@ -182,7 +186,8 @@ header p {
 }
 
 .page-title {
-  font-size: 2.25rem;
+  font-family: var(--display);
+  font-size: 2.35rem;
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.15;
@@ -259,15 +264,16 @@ body > div[align="center"] > h1:first-child,
 body > h1:first-child {
   display: inline-flex;
   width: fit-content;
-  color: var(--accent);
-  background: rgba(15, 118, 110, 0.09);
-  border: 1px solid rgba(15, 118, 110, 0.18);
+  color: var(--accent-dark);
+  background: rgba(180, 83, 9, 0.1);
+  border: 1px solid rgba(180, 83, 9, 0.2);
   border-radius: 999px;
-  padding: 0.35rem 0.75rem;
+  padding: 0.35rem 0.8rem;
   margin: 0 0 1rem;
-  font-size: 14px;
+  font-family: var(--sans);
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   line-height: 1.2;
   text-transform: uppercase;
 }
@@ -316,16 +322,16 @@ body > h1:first-child {
 }
 
 .hero-tagline {
-  font-size: 14px;
-  line-height: 1.75;
+  font-size: 17px;
+  line-height: 1.7;
   color: var(--text);
   font-weight: 400;
   margin-bottom: 1.75rem;
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 
 .hero-cta {
-  font-size: 14px;
+  font-size: 16px;
   margin: 0;
 }
 
@@ -334,20 +340,20 @@ body > h1:first-child {
   align-items: center;
   gap: 0.4rem;
   background: var(--accent);
-  color: #fff;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 0.65rem 1.4rem;
-  border-radius: 6px;
+  color: #fffdf8;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
   transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 2px 8px rgba(15,118,110,0.28);
+  box-shadow: 0 2px 8px rgba(180, 83, 9, 0.28);
 }
 
 .hero-cta a:hover {
   background: var(--accent-dark);
-  color: #fff;
+  color: #fffdf8;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(15,118,110,0.34);
+  box-shadow: 0 4px 14px rgba(180, 83, 9, 0.34);
 }
 
 /* ---- Section headings ---- */
@@ -357,11 +363,11 @@ body > h1:first-child {
 .industries h2,
 .consulting-section h2,
 .past-partners h2 {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-dark);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   margin-bottom: 1.25rem;
   padding-bottom: 0;
 }
@@ -373,8 +379,8 @@ body > h1:first-child {
 }
 
 .executive-summary p {
-  font-size: 14px;
-  line-height: 1.85;
+  font-size: 16px;
+  line-height: 1.8;
   color: var(--text-muted);
   max-width: 720px;
 }
@@ -400,12 +406,12 @@ body > h1:first-child {
 }
 
 .experience-item h3 {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-dark);
   margin-bottom: 0.875rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
 }
 
 .experience-item ul {
@@ -414,7 +420,7 @@ body > h1:first-child {
 }
 
 .experience-item li {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-muted);
   margin-bottom: 0.6rem;
   line-height: 1.5;
@@ -452,12 +458,12 @@ body > h1:first-child {
 }
 
 .expertise-col h4 {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-dark);
   margin-bottom: 0.875rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
 }
 
 .expertise-col ul {
@@ -466,7 +472,7 @@ body > h1:first-child {
 }
 
 .expertise-col li {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-muted);
   margin-bottom: 0.6rem;
   line-height: 1.5;
@@ -499,18 +505,18 @@ body > h1:first-child {
 }
 
 .industries-list li {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--accent-dark);
   background: var(--accent-glow);
-  border: 1px solid rgba(15,118,110,0.2);
+  border: 1px solid rgba(180, 83, 9, 0.22);
   padding: 0.4rem 0.875rem;
   border-radius: 999px;
-  font-weight: 500;
+  font-weight: 600;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .industries-list li:hover {
-  background: rgba(15,118,110,0.16);
+  background: rgba(180, 83, 9, 0.16);
   border-color: var(--accent);
 }
 
@@ -538,7 +544,7 @@ body > h1:first-child {
 
 .headshot:hover {
   transform: scale(1.02);
-  box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+  box-shadow: 0 20px 60px rgba(22, 19, 17, 0.2);
 }
 
 .logo-grid {
@@ -572,8 +578,8 @@ body > h1:first-child {
 }
 
 .intro p {
-  font-size: 14px;
-  line-height: 1.85;
+  font-size: 16px;
+  line-height: 1.8;
   color: var(--text-muted);
   margin-bottom: 1rem;
   max-width: 720px;
@@ -621,7 +627,8 @@ body > h1:first-child {
 }
 
 .project-content h2 {
-  font-size: 1.2rem;
+  font-family: var(--display);
+  font-size: 1.35rem;
   font-weight: 700;
   color: var(--text);
   margin-bottom: 0.875rem;
@@ -630,17 +637,17 @@ body > h1:first-child {
 }
 
 .project-content h3 {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-dark);
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   margin-top: 1rem;
   margin-bottom: 0.3rem;
 }
 
 .project-content p {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-muted);
   line-height: 1.7;
 }
@@ -648,19 +655,19 @@ body > h1:first-child {
 .live-app-panel {
   margin: 1.25rem 0 0;
   padding: 1.25rem;
-  border: 1px solid rgba(15,118,110,0.22);
+  border: 1px solid rgba(180, 83, 9, 0.22);
   border-radius: 8px;
   background:
-    linear-gradient(135deg, rgba(15,118,110,0.1), rgba(15,23,42,0.04)),
+    linear-gradient(135deg, rgba(180, 83, 9, 0.1), rgba(22, 19, 17, 0.04)),
     var(--bg-subtle);
 }
 
 .live-app-panel h4 {
   margin: 0 0 0.35rem;
-  color: var(--accent);
-  font-size: 14px;
+  color: var(--accent-dark);
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -675,7 +682,7 @@ body > h1:first-child {
 }
 
 .project-content ul li {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-muted);
   margin-bottom: 0.5rem;
   line-height: 1.6;
@@ -694,7 +701,7 @@ body > h1:first-child {
 
 .project-content ul li a {
   color: var(--accent);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .project-content ul li a:hover {
@@ -707,35 +714,35 @@ body > h1:first-child {
   display: inline-flex;
   align-items: center;
   margin-top: 1.25rem;
-  padding: 0.55rem 1.2rem;
+  padding: 0.6rem 1.25rem;
   background: var(--text);
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  border-radius: 6px;
+  color: #fffdf8;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 8px;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-  letter-spacing: 0;
+  letter-spacing: 0.01em;
   box-shadow: var(--shadow-sm);
 }
 
 .button:hover {
   background: var(--accent);
-  color: #ffffff;
+  color: #fffdf8;
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(15,118,110,0.3);
+  box-shadow: 0 4px 14px rgba(180, 83, 9, 0.3);
 }
 
 .secondary-button {
   margin-left: 0.75rem;
-  background: #ffffff;
+  background: #fffdf8;
   color: var(--text);
   border: 1px solid var(--border);
 }
 
 .secondary-button:hover {
   background: var(--accent);
-  color: #ffffff;
+  color: #fffdf8;
   border-color: var(--accent);
 }
 
@@ -759,16 +766,17 @@ body > h1:first-child {
 }
 
 .consulting-item h3 {
-  font-size: 1.05rem;
+  font-family: var(--display);
+  font-size: 1.2rem;
   font-weight: 700;
   color: var(--text);
   margin-bottom: 0.4rem;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
   line-height: 1.4;
 }
 
 .consulting-item h4 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   color: var(--text-muted);
   margin-bottom: 1rem;
@@ -776,7 +784,7 @@ body > h1:first-child {
 }
 
 .consulting-item p {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-muted);
   line-height: 1.7;
   margin-bottom: 0.5rem;
@@ -806,7 +814,7 @@ body > h1:first-child {
 }
 
 .consulting-item ul li {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-muted);
   padding-left: 1.1rem;
   position: relative;
@@ -841,23 +849,24 @@ body > h1:first-child {
 }
 
 .paragon-title .chief-title {
-  font-size: 1.15rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--text);
   margin: 0;
 }
 
 .paragon-title .company-name {
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 13px;
+  font-weight: 600;
   color: var(--accent);
   margin: 0;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
 }
 
 .paragon-description p {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--text-muted);
   line-height: 1.7;
   margin-bottom: 0.5rem;
@@ -894,10 +903,10 @@ td {
 
 th {
   color: var(--text);
-  background: #ecfdf5;
-  font-size: 14px;
+  background: #f3e6d4;
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -947,7 +956,7 @@ footer {
 }
 
 footer p {
-  font-size: 14px;
+  font-size: 15px;
   color: var(--text-light);
   margin: 0;
 }
@@ -960,11 +969,15 @@ header.page-header h1 {
 /* ---- Responsive ---- */
 @media (max-width: 768px) {
   header {
-    padding: 2.5rem 1.25rem 2rem;
+    padding: 2.4rem 1.25rem 1.9rem;
   }
 
   header h1 {
-    font-size: 2.1rem;
+    font-size: 2.15rem;
+  }
+
+  .page-title {
+    font-size: 1.9rem;
   }
 
   .topnav {
@@ -983,12 +996,16 @@ header.page-header h1 {
 
   .topnav a {
     padding: 0.875rem 0.6rem;
-    font-size: 14px;
+    font-size: 15px;
     flex-shrink: 0;
   }
 
   .container {
     padding: 2.5rem 1.25rem;
+  }
+
+  .page-heading {
+    padding: 2.25rem 1.25rem 0;
   }
 
   .hero {
@@ -997,7 +1014,7 @@ header.page-header h1 {
   }
 
   .hero-tagline {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .experience-grid {
@@ -1072,15 +1089,16 @@ header.page-header h1 {
 }
 
 .final-cta p.final-cta-text {
-  font-size: 1.5rem;
+  font-family: var(--display);
+  font-size: 1.7rem;
   font-weight: 700;
   color: var(--text);
   margin-bottom: 1.5rem;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .final-cta-button {
-  font-size: 14px;
+  font-size: 16px;
   padding: 0.75rem 2rem;
 }
 
@@ -1097,11 +1115,11 @@ header.page-header h1 {
 
 .ai-project-tag {
   display: inline-block;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent) !important;
+  color: var(--accent-dark) !important;
   background: var(--accent-glow);
   border-radius: 999px;
   padding: 0.3rem 0.75rem;
@@ -1109,22 +1127,23 @@ header.page-header h1 {
 }
 
 .ai-project h3 {
-  font-size: 1.6rem;
+  font-family: var(--display);
+  font-size: 1.7rem;
   font-weight: 700;
   line-height: 1.25;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
   color: var(--text);
   margin-bottom: 0.6rem;
 }
 
 .ai-project p,
 .ai-project li {
-  color: #334155;
-  font-size: 14px;
+  color: #4a433c;
+  font-size: 16px;
 }
 
 .ai-project .ai-project-lead {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   line-height: 1.55;
   color: var(--text);
@@ -1165,6 +1184,6 @@ header.page-header h1 {
   }
 
   .ai-project h3 {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
   }
 }
