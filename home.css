@@ -155,7 +155,15 @@
   line-height: 0.95;
   letter-spacing: -0.045em;
   color: #fff;
-  margin-bottom: 1.4rem;
+  margin-bottom: 0.55rem;
+}
+
+.h-aka {
+  margin: 0 0 1.35rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #c4b8aa;
 }
 
 .h-headline {
